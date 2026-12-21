@@ -42,35 +42,207 @@ flowchart LR
     E --> F
 ```
 
-## 🚀 Projects
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
+<p align="center">
+  A collection of systems built around data intelligence, AI, analytics and real-world problem solving.
+</p>
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<h3 align="center">🏛️ CivicSense AI</h3>
-<p align="center">A photo of a civic issue becomes a routed complaint.<br/><b>My part:</b> location, authority and duplicate detection.</p>
-<p align="center"><code>YOLOv8</code> <code>RAG</code> <code>FastAPI</code> <code>Qdrant</code></p>
-<p align="center"><a href="https://github.com/Aashish6592/CivicSense-AI"><b>View repository →</b></a></p>
+<td width="50%" valign="top" bgcolor="#101d32">
+
+<h2 align="center">🏛️ CivicSense AI</h2>
+<p align="center"><b>AI-Powered Civic Intelligence Platform</b></p>
+
+<p>
+An intelligent civic issue reporting system that transforms
+real-world complaint images into structured, actionable reports.
+Combines computer vision, geospatial intelligence and
+retrieval-based reasoning to improve complaint classification
+and authority routing.
+</p>
+
+<b>⚡ Core Capabilities</b>
+<ul>
+<li>Visual civic issue detection using YOLOv8</li>
+<li>Location-based authority identification</li>
+<li>Duplicate complaint detection</li>
+<li>RAG-powered contextual retrieval</li>
+<li>Automated complaint classification and routing</li>
+</ul>
+
+<p align="center">
+<code>Python</code> <code>YOLOv8</code> <code>RAG</code>
+<code>FastAPI</code> <code>Qdrant</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/Aashish6592/CivicSense-AI">🔗 EXPLORE PROJECT</a>
+</p>
 </td>
-<td width="50%" valign="top">
-<h3 align="center">🌆 UrbanSphere</h3>
-<p align="center">Urban big data analytics for Gurugram across mobility, weather, air quality and geography.</p>
-<p align="center"><code>Hadoop</code> <code>PySpark</code> <code>Spark SQL</code> <code>Next.js</code></p>
-<p align="center"><a href="https://github.com/Aashish6592/UrbanSphere-Urban-Big-Data-Analytics"><b>View repository →</b></a></p>
+
+<td width="50%" valign="top" bgcolor="#102820">
+
+<h2 align="center">🌆 UrbanSphere</h2>
+<p align="center"><b>Urban Big Data Analytics Platform</b></p>
+
+<p>
+A large-scale urban analytics project focused on understanding
+Gurugram through interconnected datasets covering mobility,
+weather, air quality and geographical patterns. Designed to
+explore distributed data processing and uncover relationships
+between different urban indicators.
+</p>
+
+<b>⚡ Core Capabilities</b>
+<ul>
+<li>Multi-source urban data integration</li>
+<li>Distributed processing with Apache Spark</li>
+<li>Large-scale data transformation using PySpark</li>
+<li>Analytical querying through Spark SQL</li>
+<li>Interactive data exploration interface</li>
+</ul>
+
+<p align="center">
+<code>Hadoop</code> <code>PySpark</code>
+<code>Spark SQL</code> <code>Next.js</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/Aashish6592/UrbanSphere-Urban-Big-Data-Analytics">🔗 EXPLORE PROJECT</a>
+</p>
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
-<h3 align="center">🔍 Root-Cause Engine</h3>
-<p align="center">Detects unusual revenue drops and the segment most likely behind them.</p>
-<p align="center"><code>Python</code> <code>DuckDB</code> <code>pandas</code> <code>Streamlit</code></p>
-<p align="center"><a href="https://github.com/Aashish6592/Root-cause-engine"><b>View repository →</b></a></p>
+<td width="50%" valign="top" bgcolor="#251b35">
+
+<h2 align="center">🔍 Root-Cause Engine</h2>
+<p align="center"><b>Revenue Anomaly & Root Cause Intelligence</b></p>
+
+<p>
+An analytical system designed to investigate unexpected revenue
+declines, identify abnormal business patterns and narrow down
+the customer segments contributing to performance changes.
+Goes beyond reporting metrics to investigate why business
+performance changes.
+</p>
+
+<b>⚡ Core Capabilities</b>
+<ul>
+<li>Revenue anomaly detection</li>
+<li>Segment-level performance investigation</li>
+<li>Data-driven root cause identification</li>
+<li>Analytical querying with DuckDB</li>
+<li>Interactive investigation dashboard</li>
+</ul>
+
+<p align="center">
+<code>Python</code> <code>DuckDB</code>
+<code>Pandas</code> <code>Streamlit</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/Aashish6592/Root-cause-engine">🔗 EXPLORE PROJECT</a>
+</p>
 </td>
-<td width="50%" valign="top">
-<h3 align="center">📉 Churn &amp; Retention</h3>
-<p align="center">Finds churn drivers, revenue impact and at-risk customers.</p>
-<p align="center"><code>PostgreSQL</code> <code>Python</code> <code>Power BI</code></p>
-<p align="center"><a href="https://github.com/Aashish6592/Customer-churn-revenue-analysis"><b>View repository →</b></a></p>
+
+<td width="50%" valign="top" bgcolor="#30251a">
+
+<h2 align="center">📉 Customer Churn Analytics</h2>
+<p align="center"><b>Customer Retention & Revenue Intelligence</b></p>
+
+<p>
+A data analytics solution built to understand customer churn,
+measure revenue exposure and identify high-risk customer groups.
+Uses structured relational data, advanced SQL analysis and
+interactive Power BI visualizations to translate customer
+behaviour into actionable retention insights.
+</p>
+
+<b>⚡ Core Capabilities</b>
+<ul>
+<li>Customer segmentation and RFM analysis</li>
+<li>Advanced SQL using CTEs and window functions</li>
+<li>Churn behaviour and retention analysis</li>
+<li>Revenue-at-risk identification</li>
+<li>Interactive multi-page Power BI dashboards</li>
+</ul>
+
+<p align="center">
+<code>PostgreSQL</code> <code>Python</code>
+<code>SQL</code> <code>Power BI</code>
+</p>
+
+<p align="center">
+<a href="https://github.com/Aashish6592/Customer-churn-revenue-analysis">🔗 EXPLORE PROJECT</a>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top" bgcolor="#102b35">
+
+<h2 align="center">📦 StockNest</h2>
+<p align="center"><b>Coworking Space Operations & Inventory Management</b></p>
+
+<p>
+A full-stack management platform designed to centralize
+coworking space operations across multiple branches.
+Connects room reservations, inventory management,
+maintenance workflows and organizational structures
+within a unified operational system.
+</p>
+
+<b>⚡ Core Capabilities</b>
+<ul>
+<li>Conflict-free room booking management</li>
+<li>Multi-branch inventory and stock transfers</li>
+<li>Maintenance requests and tracking</li>
+<li>Role-based Admin, Manager and Staff access</li>
+<li>Low-stock alerts and operational dashboards</li>
+</ul>
+
+<p align="center">
+<code>JavaScript</code> <code>Node.js</code>
+<code>Express</code> <code>PostgreSQL</code>
+<code>Supabase</code>
+</p>
+
+<p align="center">
+<b>🔗 Project developed during VentureX India internship</b>
+</p>
+</td>
+
+<td width="50%" valign="middle" bgcolor="#171f32">
+
+<h2 align="center">🧠 More Experiments</h2>
+
+<p align="center">
+Exploring ideas across AI, data systems,
+automation and intelligent applications.
+</p>
+
+<hr>
+
+<p align="center">
+<b>FinSightAI</b><br>
+Financial risk prediction using machine learning,
+document processing and dashboard-based insights.
+</p>
+
+<p align="center">
+<b>PulseWatch · API Insight</b><br>
+Additional explorations in monitoring,
+analytics and application intelligence.
+</p>
+
+<p align="center">
+<a href="https://github.com/Aashish6592?tab=repositories">
+<b>VIEW ALL REPOSITORIES →</b>
+</a>
+</p>
+
 </td>
 </tr>
 </table>
