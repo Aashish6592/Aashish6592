@@ -81,23 +81,49 @@ flowchart LR
 
 ## 🎯 Current Focus
 
+<h2 align="center">🎯 CURRENT FOCUS</h2>
+<p align="center">Exploring the technologies shaping the future of data and intelligent decision-making.</p>
+
 <table>
 <tr>
-<td width="50%" valign="top">
-<h4>🤖 AI and Machine Learning</h4>
-<ul>
-<li>Machine learning fundamentals and model evaluation</li>
-<li>Deep learning and computer vision</li>
-<li>NLP, LLMs and retrieval-augmented generation</li>
-</ul>
+<td width="33%" valign="top">
+
+<h3 align="center">📊 Data Intelligence</h3>
+<p align="center"><b>Understanding Data at Scale</b></p>
+
+- Advanced SQL & Query Optimization
+- Python (Pandas, NumPy)
+- Exploratory Data Analysis
+- Statistical Inference & Hypothesis Testing
+- Predictive & Prescriptive Analytics
+- Data Storytelling & Insights
+
 </td>
-<td width="50%" valign="top">
-<h4>📊 Data and Engineering</h4>
-<ul>
-<li>Statistics and experiment design</li>
-<li>PySpark and distributed processing</li>
-<li>Model serving and monitoring</li>
-</ul>
+<td width="33%" valign="top">
+
+<h3 align="center">⚙️ Modern Data Stack</h3>
+<p align="center"><b>Engineering Data Workflows</b></p>
+
+- Advanced Power BI & DAX
+- Data Modeling & Warehousing
+- ETL / ELT Pipelines
+- Apache Spark & PySpark
+- Cloud Data Platforms
+- Data Quality & Governance
+
+</td>
+<td width="33%" valign="top">
+
+<h3 align="center">🤖 AI & Future Tech</h3>
+<p align="center"><b>Building Intelligent Systems</b></p>
+
+- Generative AI & LLM Analytics
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Workflow Automation
+- Machine Learning Applications
+- Natural Language to SQL
+- Decision Intelligence
+
 </td>
 </tr>
 </table>
