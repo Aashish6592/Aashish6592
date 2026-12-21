@@ -11,16 +11,17 @@
 </div>
 
 ## 🧠 About Me
+<h1 align="center">AASHISH YADAV</h1>
 
-```python
-class Aashish:
-    degree     = "B.Tech CSE, 3rd year"
-    focus      = ["Data Science", "Artificial Intelligence"]
-    works_with = ["Python", "SQL", "PySpark", "Power BI", "FastAPI"]
+<h3 align="center">
+  Data Science &nbsp;|&nbsp; Artificial Intelligence
+</h3>
 
-    def approach(self):
-        return "Go deep. Understand why, not just what."
-```
+<p align="center">
+  B.Tech Computer Science Student
+  <br>
+  Turning Data into Intelligence and Ideas into Solutions.
+</p>
 
 ## ⚙️ My AI Pipeline
 
@@ -76,11 +77,7 @@ flowchart LR
 
 **Also built:** [FinSightAI](https://github.com/arpit7799/FinSightAI) (team: dashboard and API integration) · StockNest · PulseWatch · API Insight *(in progress)*
 
-## 🐍 Contribution Trail
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/Aashish6592/Aashish6592/output/snake.svg" width="100%" />
-</div>
 
 ## 🎯 Current Focus
 
