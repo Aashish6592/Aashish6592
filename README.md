@@ -1,118 +1,136 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0ea5e9,50:6366f1,100:10b981&height=260&text=AASHISH%20YADAV&fontSize=62&fontColor=ffffff&animation=twinkling&desc=DATA%20ANALYTICS%20%E2%80%A2%20BIG%20DATA%20%E2%80%A2%20FULL-STACK&descSize=17&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:6366f1,100:06b6d4&height=280&text=AASHISH%20YADAV&fontSize=64&fontColor=ffffff&animation=twinkling&stroke=38bdf8&strokeWidth=1&desc=DATA%20SCIENCE%20%E2%80%A2%20ARTIFICIAL%20INTELLIGENCE&descSize=18&descAlignY=68" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Turning+raw+data+into+decisions;Finding+why+a+metric+moved%2C+not+just+that+it+did;From+SQL+queries+to+distributed+pipelines" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=Data+%E2%86%92+Features+%E2%86%92+Models+%E2%86%92+Decisions;Computer+Vision+%7C+NLP+%7C+Big+Data;Building+AI+that+explains+the+%22why%22" />
 
-<p>
-  <img src="https://img.shields.io/badge/B.Tech_CSE-BML_Munjal_University-6366f1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Goal-Data_Analyst-10b981?style=for-the-badge" />
-  <img src="https://komarev.com/ghpvc/?username=Aashish6592&style=for-the-badge&color=0ea5e9&label=PROFILE+VIEWS" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:6366f1&height=54&text=ABOUT%20ME&fontSize=24&fontColor=ffffff" width="100%" />
+<img src="https://img.shields.io/badge/B.Tech_CSE-BML_Munjal_University-6366f1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Specialization-Data_Science_%26_AI-06b6d4?style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=Aashish6592&style=for-the-badge&color=8b5cf6&label=VIEWS" />
 
 </div>
 
-```yaml
-name       : Aashish Yadav
-education  : B.Tech Computer Science & Engineering, 3rd year
-experience : Tech Intern, VentureX India (2 months)
-focus      : [SQL, Python, Power BI, Big Data, Full-Stack]
-approach   : depth over surface-level work
+## 🧠 About Me
+
+```python
+class Aashish:
+    degree     = "B.Tech CSE, 3rd year"
+    focus      = ["Data Science", "Artificial Intelligence"]
+    works_with = ["Python", "SQL", "PySpark", "Power BI", "FastAPI"]
+
+    def approach(self):
+        return "Go deep. Understand why, not just what."
 ```
 
-<div align="center">
+## ⚙️ My AI Pipeline
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:6366f1&height=54&text=FEATURED%20PROJECTS&fontSize=24&fontColor=ffffff" width="100%" />
+```mermaid
+flowchart LR
+    subgraph DATA[Data layer]
+        A[(SQL)] --> B[Cleaning]
+        H[(Big data)] --> B
+    end
+    subgraph INTEL[Intelligence layer]
+        C[Statistics] --> D[Machine learning]
+        D --> E[Vision, NLP and RAG]
+    end
+    subgraph SHIP[Delivery layer]
+        F[APIs] --> G[Dashboards and apps]
+    end
+    B --> C
+    E --> F
+```
+
+## 🚀 Projects
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top">
-<h3>🔍 Metric Root-Cause Engine</h3>
-<p><b>Revenue dropped. Why?</b><br/>Detects unusual daily revenue drops and points to the business segment most likely behind them.</p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<p><a href="https://github.com/Aashish6592/Root-cause-engine"><b>Explore →</b></a></p>
+<td width="50%" valign="top">
+<h3 align="center">🏛️ CivicSense AI</h3>
+<p align="center">A photo of a civic issue becomes a routed complaint.<br/><b>My part:</b> location, authority and duplicate detection.</p>
+<p align="center"><code>YOLOv8</code> <code>RAG</code> <code>FastAPI</code> <code>Qdrant</code></p>
+<p align="center"><a href="https://github.com/Aashish6592/CivicSense-AI"><b>View repository →</b></a></p>
 </td>
-<td width="50%" align="center" valign="top">
-<h3>📉 Churn &amp; Revenue Retention</h3>
-<p><b>Why are customers leaving?</b><br/>Finds churn drivers, quantifies financial impact and flags at-risk customers for a fictional subscription company.</p>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<p><a href="https://github.com/Aashish6592/Customer-churn-revenue-analysis"><b>Explore →</b></a></p>
+<td width="50%" valign="top">
+<h3 align="center">🌆 UrbanSphere</h3>
+<p align="center">Urban big data analytics for Gurugram across mobility, weather, air quality and geography.</p>
+<p align="center"><code>Hadoop</code> <code>PySpark</code> <code>Spark SQL</code> <code>Next.js</code></p>
+<p align="center"><a href="https://github.com/Aashish6592/UrbanSphere-Urban-Big-Data-Analytics"><b>View repository →</b></a></p>
 </td>
 </tr>
 <tr>
-<td width="50%" align="center" valign="top">
-<h3>🌆 UrbanSphere</h3>
-<p><b>Big data for Gurugram</b><br/>Mobility, weather, air quality, events and geography in one distributed analytics pipeline.</p>
-<img src="https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" />
-<img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<p><a href="https://github.com/Aashish6592/UrbanSphere-Urban-Big-Data-Analytics"><b>Explore →</b></a></p>
+<td width="50%" valign="top">
+<h3 align="center">🔍 Root-Cause Engine</h3>
+<p align="center">Detects unusual revenue drops and the segment most likely behind them.</p>
+<p align="center"><code>Python</code> <code>DuckDB</code> <code>pandas</code> <code>Streamlit</code></p>
+<p align="center"><a href="https://github.com/Aashish6592/Root-cause-engine"><b>View repository →</b></a></p>
 </td>
-<td width="50%" align="center" valign="top">
-<h3>🏛️ CivicSense AI</h3>
-<p><b>Photo to complaint</b><br/>Turns a picture of a civic issue into a prioritised, routed complaint. Team project.</p>
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" />
-<p><a href="https://github.com/Aashish6592/CivicSense-AI"><b>Explore →</b></a></p>
+<td width="50%" valign="top">
+<h3 align="center">📉 Churn &amp; Retention</h3>
+<p align="center">Finds churn drivers, revenue impact and at-risk customers.</p>
+<p align="center"><code>PostgreSQL</code> <code>Python</code> <code>Power BI</code></p>
+<p align="center"><a href="https://github.com/Aashish6592/Customer-churn-revenue-analysis"><b>View repository →</b></a></p>
 </td>
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:6366f1&height=54&text=DEEP%20DIVES&fontSize=24&fontColor=ffffff" width="100%" />
+**Also built:** [FinSightAI](https://github.com/arpit7799/FinSightAI) (team: dashboard and API integration) · StockNest · PulseWatch · API Insight *(in progress)*
 
+## 🐍 Contribution Trail
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/Aashish6592/Aashish6592/output/snake.svg" width="100%" />
 </div>
 
-<details>
-<summary><b>🔍 Root-Cause Engine: how it thinks</b></summary>
+## 🎯 Current Focus
 
-```mermaid
-flowchart LR
-    A[Daily revenue] --> B{Unusual drop?}
-    B -- Yes --> C[Break down by segment]
-    C --> D[Rank likely causes]
-    D --> E[Streamlit dashboard]
-```
-</details>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>🤖 AI and Machine Learning</h4>
+<ul>
+<li>Machine learning fundamentals and model evaluation</li>
+<li>Deep learning and computer vision</li>
+<li>NLP, LLMs and retrieval-augmented generation</li>
+</ul>
+</td>
+<td width="50%" valign="top">
+<h4>📊 Data and Engineering</h4>
+<ul>
+<li>Statistics and experiment design</li>
+<li>PySpark and distributed processing</li>
+<li>Model serving and monitoring</li>
+</ul>
+</td>
+</tr>
+</table>
 
-<details>
-<summary><b>🌆 UrbanSphere: architecture</b></summary>
+## 💼 Experience
 
-```mermaid
-flowchart LR
-    A[Mobility, weather, air, events, geography] --> B[HDFS]
-    B --> C[MapReduce and PySpark]
-    C --> D[Spark SQL and ML]
-    D --> E[FastAPI]
-    E --> F[Next.js app]
-```
-Covers 12 urban nodes across Gurugram, with hourly data from 2022 to 2024.
-</details>
+<table>
+<tr>
+<td>
+<h4>VentureX India · Tech Intern (2 months)</h4>
+<ul>
+<li>Worked on StockNest, a workspace inventory management system</li>
+<li>Built interfaces with HTML, CSS and JavaScript, including form validation and modals</li>
+</ul>
+</td>
+</tr>
+</table>
 
-<details>
-<summary><b>🏛️ CivicSense AI: my contribution</b></summary>
-
-I worked on the **location**, **authority** and **duplicate detection** modules.
-
-```mermaid
-flowchart LR
-    A[Photo] --> B[Detection and severity] --> C[Location] --> D[Authority routing] --> E[Complaint draft]
-```
-</details>
+## 🧰 Tech Arsenal
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0ea5e9,100:6366f1&height=54&text=MORE%20BUILDS&fontSize=24&fontColor=ffffff" width="100%" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,postgres,mysql,fastapi,react,nextjs,nodejs,express,js,ts,git,github,vscode,linux&perline=8" />
 
-| Project | What it does | My stack / role |
-|:---:|:---:|:---:|
-| 💹 [**FinSightAI**](https://github.com/arpit7799/FinSightAI) | Team finance project | Dashboard frontend and API integration |
-| 📦 **StockNest** | Workspace inventory management | JavaScript, Express, PostgreSQL |
-| 📡 **PulseWatch** | API monitoring and incidents | Full-stack |
-| 📈 **API Insight** | API usage analytics (in progress) | React, FastAPI, PostgreSQL |
+## 📊 GitHub Analytics
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Aashish6592&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="175" src="https://streak-stats.demolab.com?user=Aashish6592&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aashish6592&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:6366f1,100:0f172a&height=140&section=footer" width="100%" />
+
+</div>
