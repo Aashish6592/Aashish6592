@@ -135,8 +135,8 @@ flowchart LR
 <td>
 <h4>VentureX India · Tech Intern (2 months)</h4>
 <ul>
-<li>Worked on StockNest, a workspace inventory management system</li>
-<li>Built interfaces with HTML, CSS and JavaScript, including form validation and modals</li>
+<li>Developed StockNest, a full-stack coworking space management platform integrating inventory, room bookings, maintenance and organizational operations.</li>
+<li>Enables centralized multi-branch management through role-based access, inventory tracking, stock transfers, maintenance workflows and real-time low-stock alerts.</li>
 </ul>
 </td>
 </tr>
